@@ -1,8 +1,6 @@
 *.tar
 *.tar.*
 *.jar
-*.exe
-*.msi
 *.deb
 *.zip
 *.tgz
